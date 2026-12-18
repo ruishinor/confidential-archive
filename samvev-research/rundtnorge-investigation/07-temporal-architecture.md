@@ -15,7 +15,7 @@
 | Past vs present | Clock reads replay time and "1 h 48 min ago"; LIVE pill changes | O (`v09`) |
 | Performance | Each hour file is 11–15 MB decoded and loads in about 2–2.5 s here; local buffer about 15 MB of memory per hour | O (E023), settings text |
 
-**Strengths.** Cheap to run (about 6.8 MB of disk per hour, no extra upstream requests), immutable hourly files that a CDN could cache, honest handling of gaps.
+**Strengths.** Cheap to run (about 6.8 MB of disk per hour, no extra upstream requests), immutable hourly files that a CDN could cache, explicit handling of gaps.
 
 **Weaknesses.** Layers are not synchronised. A user can read a replayed situation against current warnings or road closures without noticing. Interpolation between 30 s points is fine for ships and aircraft but can cut corners for buses in towns.
 

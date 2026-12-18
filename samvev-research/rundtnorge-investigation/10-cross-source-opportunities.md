@@ -55,7 +55,7 @@ Every item states whether it shows **correlation** (things seen together) or rel
 | Compatibility | Polygons to municipalities (record partial overlap); daily |
 | Method | Counting days with at least one warning; no risk score |
 | Value | Seasonal patterns (coastal gales, inland avalanche danger) next to Samvev's climate normals |
-| Limits | Warnings reflect forecasters' thresholds and regions, which change; a warning is not an event that happened |
+| Limits | Warnings reflect forecasters' thresholds and regions, which change; a warning is not an event that happened. MET's archive covers Jan 2019 – Apr 2026 and is updated yearly; older alerts use an earlier CAP profile and some lack county or coordinates (E044) |
 | Compute | Light |
 | Validation | Reconcile counts with a sample of archived warnings; check polygon intersections on coastal municipalities |
 | Advances Samvev | Yes, as environment context; not for emergency use (Samvev's stated limitation) |

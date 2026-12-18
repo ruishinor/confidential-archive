@@ -14,7 +14,7 @@ Samvev baseline: `ruishinor/SAMVEV` `main` at `0a7671f` (18 December 2026). Samv
 | G6 | One time control across layers | Partially implemented | Timeline lens years, Daylight date and time, land history, Lab replay are separate | Unify on a shared cursor |
 | G7 | Time and selection in the share link | Supported architecturally, not implemented | `app.hash.register` in `app/api.js`; current hash has lens, selection, view | Add `t=` |
 | G8 | Replay of moving objects | Not relevant | — | No moving-object data in Samvev |
-| G9 | Gaps shown honestly in playback | Partially implemented | "Missing is not zero" rule, `null` values, boundary breaks in population series | Extend the rule to time series manifests |
+| G9 | Gaps shown in playback | Partially implemented | "Missing is not zero" rule, `null` values, boundary breaks in population series | Extend the rule to time series manifests |
 | G10 | Visual convention for estimated vs observed | Partially implemented | Data status per value in the Sources tab; Lab results kept separate | Map-wide styling convention missing |
 | G11 | Plain staleness wording on every object | Partially implemented | Uplinks say liveness is unknown; retrieval dates in Almanac | Add a freshness line to every card |
 | G12 | One card frame for every selectable thing | Partially implemented | City and region panels share `ui/infoPanel.js`; sites, shelters, uplinks have own cards | Unified inspector (wireframe A) |
