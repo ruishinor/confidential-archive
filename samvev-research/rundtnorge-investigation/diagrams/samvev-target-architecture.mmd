@@ -1,0 +1,21 @@
+%% Recommended Samvev architecture for time-aware observations (research proposal, 2026-12-18).
+flowchart TB
+  subgraph Job["Scheduled job (GitHub Actions)"]
+    A["Adapters: publication schedule, conditional requests, reduction"] --> RB["Raw bodies by SHA-256 + append-only log (private, 90 days)"]
+    RB --> OR["Observation records (samvev-observation/0)"]
+    OR --> V["Validator"]
+    V --> P["Monthly partitions + manifest (sources, hashes, gaps)"]
+  end
+  P -->|"publish; past months immutable"| S[("Object storage, public read (decision D1)")]
+  B["Existing build: python -m pipeline"] --> WD["web/data, tiles, sources.json, Almanac"]
+  subgraph Client["Samvev in the browser"]
+    REG["Dataset registry"] --> L["Loader: partitions for the cursor window"]
+    T["Time cursor (hash t=)"] --> L
+    T --> TL["Timeline lens, Daylight, land history"]
+    L --> OV["Observation overlay: aggregate far, points near"]
+    L --> IN["Inspector adapters: freshness line, status words"]
+    LAB["Simulation Lab: observed baselines copied with provenance; outputs status=simulated"]
+  end
+  S --> L
+  WD --> Client
+  L -.->|"baseline values"| LAB

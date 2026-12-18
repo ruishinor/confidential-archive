@@ -1,0 +1,292 @@
+[
+ {
+  "name": "entur-jp-departures-oslo-s",
+  "url": "https://api.entur.io/journey-planner/v3/graphql",
+  "status": 200,
+  "wire_bytes": 2084,
+  "bytes": 2084,
+  "ms": 671,
+  "headers": {
+   "content-type": "application/json",
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0"
+  },
+  "sha256": "ecb13ab56b3e4bf511e916b71a25b60bea1cbdd28259c77dfa31468e3eeafb69",
+  "retrieved": "2026-12-18T16:57:09Z"
+ },
+ {
+  "name": "entur-vehicles-oslo-bbox",
+  "url": "https://api.entur.io/realtime/v2/vehicles/graphql",
+  "status": 200,
+  "wire_bytes": 7790,
+  "bytes": 7790,
+  "ms": 213,
+  "headers": {
+   "content-type": "application/json",
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0"
+  },
+  "sha256": "7181497181e7123b9cbb4897f9748f573223ca40e24daf9b03dffc82d241513a",
+  "retrieved": "2026-12-18T16:57:10Z"
+ },
+ {
+  "name": "entur-situations-sky",
+  "url": "https://api.entur.io/journey-planner/v3/graphql",
+  "status": 200,
+  "wire_bytes": 1507,
+  "bytes": 11835,
+  "ms": 271,
+  "headers": {
+   "content-encoding": "gzip",
+   "content-type": "application/json",
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0"
+  },
+  "sha256": "64e1ee4fb4c3ac5725a0901a8ebfa5774adf2bb878f9b58cf47bffbc419de094",
+  "retrieved": "2026-12-18T16:57:11Z"
+ },
+ {
+  "name": "met-locationforecast-bergen",
+  "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=60.39&lon=5.32",
+  "status": 200,
+  "wire_bytes": 2505,
+  "bytes": 37056,
+  "ms": 415,
+  "headers": {
+   "Content-Type": "application/json",
+   "Expires": "Fri, 18 Dec 2026 17:16:47 GMT",
+   "Last-Modified": "Fri, 18 Dec 2026 16:46:02 GMT",
+   "Content-Encoding": "gzip",
+   "Age": "670"
+  },
+  "sha256": "7a971128c4f34aad48c374be3abc055985ba2330b7cba3825673496abec31e28",
+  "retrieved": "2026-12-18T16:57:13Z"
+ },
+ {
+  "name": "met-metalerts-current",
+  "url": "https://api.met.no/weatherapi/metalerts/2.0/current.json",
+  "status": 200,
+  "wire_bytes": 8618,
+  "bytes": 70830,
+  "ms": 407,
+  "headers": {
+   "Content-Type": "application/json;charset=UTF-8",
+   "Content-Encoding": "gzip",
+   "Expires": "Fri, 18 Dec 2026 16:57:38 GMT",
+   "Last-Modified": "Fri, 18 Dec 2026 16:55:28 GMT",
+   "Age": "107"
+  },
+  "sha256": "a9a0ce181b31aded8fcadddb3c3d12a5477bccc1be72272f303ab9d6378b20a9",
+  "retrieved": "2026-12-18T16:57:15Z"
+ },
+ {
+  "name": "hvakosterstrommen-no1-today",
+  "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-18_NO1.json",
+  "status": 200,
+  "wire_bytes": 442,
+  "bytes": 3352,
+  "ms": 486,
+  "headers": {
+   "Content-Type": "application/json",
+   "last-modified": "Thu, 17 Dec 2026 12:04:57 GMT",
+   "etag": "W/\"6b23cfe9-d18\"",
+   "Cache-Control": "public, max-age=604800",
+   "Content-Encoding": "gzip",
+   "Age": "103935"
+  },
+  "sha256": "a1f2108e93c9a59b16c5c4c91dfac744b920aa8a48e9e45060a023e6269c7326",
+  "retrieved": "2026-12-18T16:57:18Z"
+ },
+ {
+  "name": "statnett-overview",
+  "url": "https://driftsdata.statnett.no/restapi/ProductionConsumption/GetLatestDetailedOverview",
+  "status": 200,
+  "wire_bytes": 21655,
+  "bytes": 21655,
+  "ms": 1251,
+  "headers": {
+   "Cache-Control": "no-cache",
+   "Content-Type": "application/json; charset=utf-8",
+   "Expires": "-1"
+  },
+  "sha256": "e271ab590abd012f318646c9475a0b73ae41a615e54c96b0a615e3b45c200deb",
+  "retrieved": "2026-12-18T16:57:22Z"
+ },
+ {
+  "name": "nve-reservoir-statistics",
+  "url": "https://biapi.nve.no/magasinstatistikk/api/Magasinstatistikk/HentOffentligDataSisteUke",
+  "status": 200,
+  "wire_bytes": 819,
+  "bytes": 2462,
+  "ms": 518,
+  "headers": {
+   "Content-Type": "application/json; charset=utf-8",
+   "Content-Encoding": "gzip"
+  },
+  "sha256": "e2dd2b897e20507c3af930e5904d0b6ba24a389c3cdba5df9f108b4ba9733887",
+  "retrieved": "2026-12-18T16:57:23Z"
+ },
+ {
+  "name": "nve-avalanche-regions-today",
+  "url": "https://api01.nve.no/hydrology/forecast/avalanche/v6.3.0/api/RegionSummary/Simple/1/2026-12-18/2026-12-18",
+  "status": 200,
+  "wire_bytes": 22769,
+  "bytes": 22769,
+  "ms": 590,
+  "headers": {
+   "Cache-Control": "no-cache",
+   "Content-Type": "application/json; charset=utf-8",
+   "Expires": "-1"
+  },
+  "sha256": "73999ee3f50b58f90c29e016b485c0e97f128b09575657cd8ec742d452702c6b",
+  "retrieved": "2026-12-18T16:57:25Z"
+ },
+ {
+  "name": "avinor-flydata-bgo",
+  "url": "https://asrv.avinor.no/XmlFeed/v1.0?TimeFrom=1&TimeTo=4&airport=BGO&direction=D",
+  "status": 200,
+  "wire_bytes": 8738,
+  "bytes": 8738,
+  "ms": 1507,
+  "headers": {
+   "Cache-Control": "no-cache, no-store, max-age=0, must-revalidate",
+   "Expires": "0",
+   "Content-Type": "application/xml;charset=iso-8859-1"
+  },
+  "sha256": "776884bf0dcf86d6d866bc3684446c3f552d7b295b7fec8e32fb2f29a803e885",
+  "retrieved": "2026-12-18T16:57:27Z"
+ },
+ {
+  "name": "avinor-flydata-legacy-bgo",
+  "url": "https://flydata.avinor.no/XmlFeed.asp?TimeFrom=1&TimeTo=4&airport=BGO&direction=D",
+  "error": "URLError(OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'))"
+ },
+ {
+  "name": "adsbfi-opendata-oslo-50nm",
+  "url": "https://opendata.adsb.fi/api/v2/lat/60.0/lon/10.8/dist/50",
+  "status": 200,
+  "wire_bytes": 3159,
+  "bytes": 11002,
+  "ms": 277,
+  "headers": {
+   "Content-Type": "application/json",
+   "Cache-Control": "no-store",
+   "Content-Encoding": "gzip"
+  },
+  "sha256": "536a80aad021403219c1ae0301b2c028fa4c52f171b5d432a6613c93b091b271",
+  "retrieved": "2026-12-18T16:57:31Z"
+ },
+ {
+  "name": "noaa-ovation-aurora",
+  "url": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
+  "status": 200,
+  "wire_bytes": 151259,
+  "bytes": 919230,
+  "ms": 272,
+  "headers": {
+   "Content-Type": "application/json",
+   "Content-Encoding": "gzip",
+   "ETag": "W/\"e06be-662eb6081af35\"",
+   "Last-Modified": "Fri, 18 Dec 2026 16:55:36 GMT",
+   "Cache-Control": "max-age=60",
+   "Expires": "Fri, 18 Dec 2026 16:57:42 GMT",
+   "Age": "50"
+  },
+  "sha256": "b476b4ae937cfddf98dd06d2924012f4d2e956c99c9f2e92670994689d2f7149",
+  "retrieved": "2026-12-18T16:57:32Z"
+ },
+ {
+  "name": "rainviewer-weather-maps",
+  "url": "https://api.rainviewer.com/public/weather-maps.json",
+  "status": 200,
+  "wire_bytes": 319,
+  "bytes": 818,
+  "ms": 450,
+  "headers": {
+   "content-type": "application/json",
+   "etag": "W/\"W/\"4164931338\"\"",
+   "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
+   "cache-control": "no-cache",
+   "content-encoding": "gzip"
+  },
+  "sha256": "1a67cda2285319bb73c657dbd6c57c9952560c0458489bed109f723b9e0b50f8",
+  "retrieved": "2026-12-18T16:57:35Z"
+ },
+ {
+  "name": "gbfs-oslo-discovery",
+  "url": "https://gbfs.urbansharing.com/oslobysykkel.no/gbfs.json",
+  "status": 200,
+  "wire_bytes": 233,
+  "bytes": 634,
+  "ms": 397,
+  "headers": {
+   "content-encoding": "gzip",
+   "content-type": "application/json",
+   "etag": "\"dno0n9drrc6bhm-gzip\"",
+   "last-modified": "Fri, 18 Dec 2026 16:57:35 GMT"
+  },
+  "sha256": "7dc94e2df95c7e5f741a06a0bbcf85eb010a7232f107dc6b84dc56124f4a736d",
+  "retrieved": "2026-12-18T16:57:36Z"
+ },
+ {
+  "name": "gbfs-oslo-station-status",
+  "url": "https://gbfs.urbansharing.com/oslobysykkel.no/station_status.json",
+  "status": 200,
+  "wire_bytes": 2468,
+  "bytes": 77913,
+  "ms": 380,
+  "headers": {
+   "content-encoding": "gzip",
+   "content-type": "application/json",
+   "etag": "\"dno0n9elj0d51o49-gzip\"",
+   "last-modified": "Fri, 18 Dec 2026 16:57:35 GMT"
+  },
+  "sha256": "b965e738336e845e4f2941e948bc1b12e37b3c9cc072673ef671e141a595beaa",
+  "retrieved": "2026-12-18T16:57:37Z"
+ },
+ {
+  "name": "kartverket-wmts-capabilities",
+  "url": "https://cache.kartverket.no/v1/wmts/1.0.0/WMTSCapabilities.xml",
+  "status": 200,
+  "wire_bytes": 35627,
+  "bytes": 35627,
+  "ms": 584,
+  "headers": {
+   "content-type": "application/xml"
+  },
+  "sha256": "c63f32cd898f8acfa08b5cb54f68eddeed60419f4df63c14cd086bdfe72c9a9c",
+  "retrieved": "2026-12-18T16:57:40Z"
+ },
+ {
+  "name": "kartverket-topo-tile-z6",
+  "url": "https://cache.kartverket.no/v1/wmts/1.0.0/topo/default/webmercator/6/16/33.png",
+  "status": 200,
+  "wire_bytes": 10146,
+  "bytes": 10146,
+  "ms": 374,
+  "headers": {
+   "content-type": "image/png",
+   "etag": "943b3587f455cbb8e02e02df6e507305",
+   "last-modified": "Sat, 05 Dec 2026 08:05:45 GMT",
+   "cache-control": "public, max-age=345600, s-maxage=345600"
+  },
+  "sha256": "dfa0f82f45eb6f9cef11258ebb2b4edfe48d7233aa06a5ad16f1b7710dc3b505",
+  "retrieved": "2026-12-18T16:57:42Z"
+ },
+ {
+  "name": "mapterhorn-tile-z8",
+  "url": "https://tiles.mapterhorn.com/8/133/74.webp",
+  "status": 200,
+  "wire_bytes": 191100,
+  "bytes": 191100,
+  "ms": 241,
+  "headers": {
+   "Content-Type": "image/webp",
+   "Age": "104215",
+   "Cache-Control": "public, max-age=604800",
+   "Last-Modified": "Thu, 17 Dec 2026 12:00:49 GMT"
+  },
+  "sha256": "e8f8cc1865a95c4fdb9e1ba5e06e2aab423e363134fd4c11c51c429a881819a8",
+  "retrieved": "2026-12-18T16:57:45Z"
+ }
+]

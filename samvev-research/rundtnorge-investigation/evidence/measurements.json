@@ -1,0 +1,379 @@
+{
+ "date": "2026-12-18",
+ "build": "d03c42dd4d31",
+ "method": "Playwright Chromium 1440x900 (desktop) and iPhone 13 profile, from a cloud container in the US through an HTTPS proxy; instrumented EventSource and fetch wrappers counted decoded bytes; Chrome DevTools Protocol counted encoded bytes. Software WebGL, so frame rates are not representative.",
+ "object_counts_at_load": {
+  "transit": 2799,
+  "ship": 3557,
+  "plane": 143,
+  "bike": 423,
+  "cam": 926
+ },
+ "visible_at_national_zoom": {
+  "transit": 2758,
+  "ship": 3394,
+  "plane": 143,
+  "bike": 0,
+  "cam": 0
+ },
+ "status_examples": [
+  {
+   "source": "oslo",
+   "state": "ok",
+   "detail": "748 Ruter vehicles placed from the timetable, 742 with live delay predictions",
+   "count": 748,
+   "updated": 1797612421759
+  },
+  {
+   "source": "transit",
+   "state": "ok",
+   "detail": "Live push from Entur",
+   "count": 2058,
+   "updated": 1797612424373
+  },
+  {
+   "source": "flights",
+   "state": "ok",
+   "detail": "Avinor: 980 flights at 43 airports",
+   "count": 980,
+   "updated": 1797612425739
+  }
+ ],
+ "initial_load": {
+  "html_transfer_bytes": 8716,
+  "dom_content_loaded_ms": 2640,
+  "init_snapshot_decoded_bytes": 5223400,
+  "init_ms": 1141,
+  "js_files": 32,
+  "js_total_bytes_uncompressed": 684191
+ },
+ "live_stream_decoded_by_message_type_172s": {
+  "hello": {
+   "n": 1,
+   "bytes": 24
+  },
+  "clock": {
+   "n": 13,
+   "bytes": 39
+  },
+  "feed": {
+   "n": 643,
+   "bytes": 4215061
+  },
+  "status": {
+   "n": 91,
+   "bytes": 11144
+  }
+ },
+ "live_stream_decoded_by_source_172s": {
+  "transit:z": {
+   "n": 342,
+   "bytes": 1870292,
+   "first": 2694,
+   "last": 171523
+  },
+  "ships:z": {
+   "n": 169,
+   "bytes": 230099,
+   "first": 3275,
+   "last": 171417
+  },
+  "planes:z": {
+   "n": 68,
+   "bytes": 116435,
+   "first": 3765,
+   "last": 171279
+  },
+  "oslo:z": {
+   "n": 43,
+   "bytes": 1134852,
+   "first": 5279,
+   "last": 169430
+  },
+  "flights": {
+   "n": 11,
+   "bytes": 194581,
+   "first": 7193,
+   "last": 163101
+  },
+  "bikes": {
+   "n": 5,
+   "bytes": 1919,
+   "first": 41005,
+   "last": 141036
+  },
+  "roadweather": {
+   "n": 1,
+   "bytes": 103321,
+   "first": 109092,
+   "last": 109092
+  },
+  "radar": {
+   "n": 1,
+   "bytes": 1499,
+   "first": 109487,
+   "last": 109487
+  },
+  "alerts": {
+   "n": 1,
+   "bytes": 38353,
+   "first": 109488,
+   "last": 109488
+  },
+  "disruptions": {
+   "n": 1,
+   "bytes": 193771,
+   "first": 109649,
+   "last": 109649
+  },
+  "roads": {
+   "n": 1,
+   "bytes": 329939,
+   "first": 109835,
+   "last": 109835
+  }
+ },
+ "live_stream_wire": {
+  "window_s": 125.226,
+  "encoded_bytes": 1114604,
+  "decoded_bytes": 3030053,
+  "encoded_bytes_per_s": 8901,
+  "encoded_MB_per_hour": 32.0,
+  "content_encoding": "gzip",
+  "cache_control": "no-cache, no-transform"
+ },
+ "service_calls_decoded_bytes": {
+  "postcards": {
+   "bytes_decoded": 39749,
+   "ms": 516,
+   "method": "GET"
+  },
+  "init": {
+   "bytes_decoded": 5223400,
+   "ms": 1141,
+   "method": "GET"
+  },
+  "svc/ferryQuays": {
+   "bytes_decoded": 30377,
+   "ms": 703,
+   "method": "POST"
+  },
+  "svc/cabins": {
+   "bytes_decoded": 110365,
+   "ms": 640,
+   "method": "POST"
+  },
+  "svc/geocode": {
+   "bytes_decoded": 1349,
+   "ms": 710,
+   "method": "POST"
+  },
+  "replay/index": {
+   "bytes_decoded": 6606,
+   "ms": 709,
+   "method": "GET"
+  },
+  "replay/hour": {
+   "bytes_decoded": 11074786,
+   "ms": 2478,
+   "method": "GET"
+  },
+  "svc/power": {
+   "bytes_decoded": 736514,
+   "ms": 604,
+   "method": "POST"
+  },
+  "svc/offshore": {
+   "bytes_decoded": 607260,
+   "ms": 607,
+   "method": "POST"
+  }
+ },
+ "replay_index": {
+  "intervalMs": 30000,
+  "keepDays": 90,
+  "hours": "406 keys from 2026-12-01T19 to 2026-12-18T16 (UTC), consecutive",
+  "firstMs": 1796151600000,
+  "lastMs": 1797612486701.5,
+  "totalMB": 2752.1
+ },
+ "replay_hour_cache_control": {
+  "completed_hour": "public, max-age=86400, immutable",
+  "current_hour": "public, max-age=25",
+  "cf_cache_status": "DYNAMIC"
+ },
+ "third_party_encoded_bytes_visual_session": {
+  "rundtnorge.no": 19714246,
+  "cache.kartverket.no": 32632127,
+  "tiles.mapterhorn.com": 9756910,
+  "kamera.atlas.vegvesen.no": 182903,
+  "tilecache.rainviewer.com": 195360
+ },
+ "js_heap_used_bytes": {
+  "after_25s": 50400000,
+  "after_172s": 50400000
+ },
+ "phone_layout": {
+  "viewport": [
+   390,
+   664
+  ],
+  "controls": [
+   {
+    "t": "Søk i Norge",
+    "w": 184,
+    "h": 38,
+    "y": 7
+   },
+   {
+    "t": "Hvor er jeg? Viser vær, avgang",
+    "w": 34,
+    "h": 34,
+    "y": 9
+   },
+   {
+    "t": "NO",
+    "w": 32,
+    "h": 32,
+    "y": 10
+   },
+   {
+    "t": "EN",
+    "w": 32,
+    "h": 32,
+    "y": 10
+   },
+   {
+    "t": "Lag",
+    "w": 76,
+    "h": 54,
+    "y": 610
+   },
+   {
+    "t": "Nå",
+    "w": 76,
+    "h": 54,
+    "y": 610
+   },
+   {
+    "t": "Mitt",
+    "w": 76,
+    "h": 54,
+    "y": 610
+   },
+   {
+    "t": "Strøm",
+    "w": 76,
+    "h": 54,
+    "y": 610
+   },
+   {
+    "t": "Mer",
+    "w": 76,
+    "h": 54,
+    "y": 610
+   },
+   {
+    "t": "DIREKTE",
+    "w": 82,
+    "h": 26,
+    "y": 567
+   },
+   {
+    "t": "Spol tilbake",
+    "w": 100,
+    "h": 26,
+    "y": 567
+   },
+   {
+    "t": "Kart © Kartverket · Åpne datak",
+    "w": 173,
+    "h": 17,
+    "y": 104
+   },
+   {
+    "t": "Skjul hurtiglinje",
+    "w": 34,
+    "h": 20,
+    "y": 132
+   },
+   {
+    "t": "Kollektivtrafikk (buss, tog, f",
+    "w": 36,
+    "h": 32,
+    "y": 154
+   },
+   {
+    "t": "Skip langs kysten (AIS)",
+    "w": 36,
+    "h": 32,
+    "y": 188
+   },
+   {
+    "t": "Fly i lufta",
+    "w": 36,
+    "h": 32,
+    "y": 222
+   },
+   {
+    "t": "Veikameraer (900+)",
+    "w": 36,
+    "h": 32,
+    "y": 256
+   },
+   {
+    "t": "Fjelloverganger og status",
+    "w": 36,
+    "h": 32,
+    "y": 290
+   },
+   {
+    "t": "Strømpriser, magasiner og kraf",
+    "w": 36,
+    "h": 32,
+    "y": 324
+   },
+   {
+    "t": "DNT-hytter i fjellet",
+    "w": 36,
+    "h": 32,
+    "y": 358
+   },
+   {
+    "t": "Nordlysvarsel",
+    "w": 36,
+    "h": 32,
+    "y": 392
+   },
+   {
+    "t": "Alle kartlag",
+    "w": 36,
+    "h": 32,
+    "y": 433
+   },
+   {
+    "t": "Lars i Stavanger",
+    "w": 90,
+    "h": 16,
+    "y": 72
+   },
+   {
+    "t": "Fest ditt →",
+    "w": 87,
+    "h": 28,
+    "y": 66
+   },
+   {
+    "t": "×",
+    "w": 24,
+    "h": 24,
+    "y": 68
+   }
+  ],
+  "vehicle_sheet": {
+   "y": 412,
+   "h": 194,
+   "w": 390
+  }
+ }
+}

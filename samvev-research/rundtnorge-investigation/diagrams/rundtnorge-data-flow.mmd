@@ -1,0 +1,31 @@
+%% RundtNorge data flow as observed 2026-12-18. V = verified in public JS and traffic, D = documented by RundtNorge, I = inferred.
+flowchart LR
+  subgraph Upstream
+    EN["Entur vehicles, journeys, SIRI-SX (I: push)"]
+    RU["Ruter timetable + delays via Entur (D)"]
+    AIS["Kystverket / BarentsWatch AIS (D)"]
+    ADS["adsb.fi ADS-B, with permission (D)"]
+    AV["Avinor flight XML (D, V shape)"]
+    VV["Vegvesen DATEX: roads, road weather, cameras (D, V shape)"]
+    MET["MET alerts and forecasts (D, V shape)"]
+    OTH["NVE, varsom, NOAA, GBFS, Sodir, hvakosterstrommen, Statnett (D)"]
+  end
+  subgraph Server["Server in Oslo (D)"]
+    AD["Source adapters (I)"] --> ST["In-memory live state (I, strong)"]
+    ST --> CO["Codec: handles + deltas + seq (V comment)"]
+    ST --> SN["30 s snapshots -> hourly RNR1 files, 90 days (V index)"]
+    PX["Lookup proxy: Entur, Kartverket, MET (D)"]
+  end
+  subgraph Browser["Browser or Electron app"]
+    API["web-api.js (V)"] --> STO["store.js: dead reckoning, staleness (V)"]
+    STO --> RD["deck.gl overlay (V)"]
+    MAP["MapLibre basemap, terrain, radar, GeoJSON (V)"]
+    RP["replay.js: interpolation, gap > 5 min jumps (V)"]
+  end
+  EN & RU & AIS & ADS & AV & VV & MET & OTH --> AD
+  CO -- "SSE api/stream (V)" --> API
+  ST -- "GET api/init snapshot (V)" --> API
+  SN -- "GET api/replay/hour (V)" --> RP
+  API -- "POST api/svc/* (V)" --> PX
+  CDN["Kartverket WMTS, Mapterhorn, RainViewer, Vegvesen images/HLS, Planespotters, Wikimedia (V, CSP)"] --> MAP
+  CF["Cloudflare (V)"] -.-> API

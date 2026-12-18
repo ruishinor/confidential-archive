@@ -17,6 +17,7 @@ there, and copies already taken cannot be recalled.
 | --- | --- | --- | --- |
 | ruishinor/green-core | `research/`, `research-archive/`, `docs/02-research/` | `green-core-confidential.bundle` (211 files, 43 commits, all 177 branch tips) | `908cf0abe7dbc89c2e90706ddb931aeb7ad3295e63ebd9db05e613715e970bac` |
 | ruishinor/ProgressPal | `docs/audits/` | `ProgressPal-confidential.bundle` (2 files, 1 commit, 101 branch tips, 7 tags) | `2df53ac3092e097c38d74e164b18ccc3165e5c4ca018ffc7893967f9f87df5fe` |
+| ruishinor/SAMVEV (research about it) | `samvev-research/rundtnorge-investigation/` | none: plain files, added 2026-12-18 | listed per file in `SHA256SUMS` |
 
 Each bundle holds the full history of those paths only, extracted with
 `git filter-repo --path` from fresh mirrors. Other files are dropped and
@@ -27,6 +28,8 @@ folders are plain copies of the current files: green-core `main` at
 `910f0b6` and ProgressPal `master` at `0e8ab4c`.
 
 `SHA256SUMS` lists every file in this repository except itself.
+
+`samvev-research/` holds research the owner asked to keep here rather than in Samvev's public repository. Start with `samvev-research/rundtnorge-investigation/README.md`.
 
 ## Verify and restore
 
